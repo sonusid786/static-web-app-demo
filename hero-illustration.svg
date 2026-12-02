@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470" role="img" aria-labelledby="title desc">
+<title id="title">Analytics dashboard illustration</title><desc id="desc">A floating dashboard card with sample metrics and a bar chart.</desc>
+<defs><linearGradient id="orb" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8d5ff"/><stop offset="1" stop-color="#baf2df"/></linearGradient><linearGradient id="purple" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8d86ff"/><stop offset="1" stop-color="#d4d1ff"/></linearGradient><linearGradient id="green" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6ad6b1"/><stop offset="1" stop-color="#c9f5e6"/></linearGradient><filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#232750" flood-opacity=".14"/></filter></defs>
+<circle cx="280" cy="235" r="205" fill="url(#orb)" opacity=".8"/>
+<g transform="translate(55 45) rotate(2 225 180)" filter="url(#shadow)">
+<rect x="0" y="0" width="450" height="365" rx="24" fill="#fff" fill-opacity=".94" stroke="#fff"/>
+<text x="28" y="42" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#101828">Your overview</text>
+<text x="28" y="62" font-family="Arial,sans-serif" font-size="10" fill="#98a2b3">A little progress goes a long way</text>
+<rect x="338" y="23" width="88" height="24" rx="12" fill="#e5fbf2"/><circle cx="350" cy="35" r="3" fill="#15966d"/><text x="359" y="39" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#16815e">LIVE PREVIEW</text>
+<rect x="24" y="84" width="402" height="112" rx="15" fill="#f8f8ff"/>
+<text x="43" y="112" font-family="Arial,sans-serif" font-size="11" fill="#667085">Your momentum</text>
+<text x="43" y="151" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#101828">Looking good.</text>
+<text x="43" y="174" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#15966d">↑ Built for your next step</text>
+<g transform="translate(42 220)">
+<rect x="0" y="70" width="32" height="48" rx="6" fill="url(#purple)"/><rect x="47" y="48" width="32" height="70" rx="6" fill="url(#green)"/><rect x="94" y="60" width="32" height="58" rx="6" fill="url(#purple)"/><rect x="141" y="30" width="32" height="88" rx="6" fill="url(#green)"/><rect x="188" y="42" width="32" height="76" rx="6" fill="url(#purple)"/><rect x="235" y="13" width="32" height="105" rx="6" fill="url(#green)"/><rect x="282" y="27" width="32" height="91" rx="6" fill="url(#purple)"/><rect x="329" y="0" width="32" height="118" rx="6" fill="url(#green)"/>
+</g>
+<rect x="24" y="350" width="190" height="0" rx="10" fill="#fff"/>
+</g>
+</svg>
